@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Secrets
+.env
+
+# Logs and Tunnels
+tunnel_log.txt
+cloudflared.exe
+cloudflared
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
